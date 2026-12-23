@@ -11,6 +11,17 @@
       ],
       "destination": "https://www.dentalartsm.ba/:path*",
       "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "dental-art-sm-sigma\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.dentalartsm.ba/:path*",
+      "permanent": true
     }
   ]
 }
