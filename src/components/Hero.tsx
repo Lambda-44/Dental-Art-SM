@@ -29,11 +29,11 @@ export default function Hero() {
         <div className="fade-up" style={{ animationDelay: "60ms" }}>
           <p className="eyebrow mb-5">Privatna stomatološka ordinacija</p>
           <h1 className="inline-block font-display font-medium text-[2.6rem] leading-[1.06] sm:text-[3.4rem] lg:text-[3.9rem] text-[color:var(--color-ink)] max-w-xl">
-            Vaš osmijeh zaslužuje najbolju brigu.
+            Dental Art SM – stomatološka ordinacija u Travniku.
             <SmileMark className="block w-full h-3 sm:h-4 mt-2" />
           </h1>
           <p className="mt-7 text-lg text-[color:var(--color-ink-soft)] max-w-md leading-relaxed">
-            Moderna stomatologija, stručan tim i individualan pristup svakom pacijentu.
+            Umjetnost zdravog osmijeha. Savremena stomatološka njega, stručan tim i individualan pristup svakom pacijentu.
           </p>
 
           <div className="mt-9 flex flex-col sm:flex-row gap-3">

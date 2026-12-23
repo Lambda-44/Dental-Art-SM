@@ -42,9 +42,8 @@ export default function About() {
             underline
           />
           <p className="mt-6 text-[color:var(--color-ink-soft)] leading-relaxed">
-            U Dental Art SM vjerujemo da dobra stomatologija počinje odnosom povjerenja.
-            Svaki pregled i tretman prilagođavamo individualnim potrebama pacijenta, uz jasnu
-            komunikaciju o svakom koraku terapije.
+            U Dental Art SM, privatnoj stomatološkoj ordinaciji u Travniku, vjerujemo da dobra stomatologija počinje odnosom povjerenja. 
+            Svaki pregled i tretman prilagođavamo individualnim potrebama pacijenta, uz jasnu komunikaciju o svakom koraku terapije.
           </p>
           <p className="mt-4 text-[color:var(--color-ink-soft)] leading-relaxed">
             Kombinacijom savremene tehnologije, preventivnog pristupa i pažnje prema detaljima,
