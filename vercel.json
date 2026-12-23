@@ -6,7 +6,7 @@
       "has": [
         {
           "type": "host",
-          "value": "dental-art-sm.vercel.app"
+          "value": "dental-art-sm\\.vercel\\.app"
         }
       ],
       "destination": "https://www.dentalartsm.ba/:path*",
